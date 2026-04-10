@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 450" role="img" aria-labelledby="title" shape-rendering="crispEdges">
+  <title id="title">Red rug in grass</title>
+  <rect width="450" height="450" fill="#168d11"/>
+  <path d="M0 52h450v398H0Z" fill="#0b7e10"/>
+  <path d="M0 240h450v210H0Z" fill="#08630e"/>
+  <g opacity=".7">
+    <rect x="16" y="48" width="92" height="24" fill="#209d18"/>
+    <rect x="146" y="78" width="78" height="18" fill="#148b12"/>
+    <rect x="308" y="52" width="108" height="24" fill="#1c9517"/>
+    <rect x="42" y="318" width="164" height="28" fill="#07670d"/>
+    <rect x="260" y="340" width="132" height="22" fill="#075f0d"/>
+  </g>
+  <path d="M140 82c87 21 159 16 216-14-13 73-1 146 35 219-69-10-135 6-200 47 8-81-9-165-51-252Z" fill="#d72408"/>
+  <path d="M157 101c70 18 129 15 178-11-10 60 1 120 31 181-57-7-112 7-165 38 4-65-10-134-44-208Z" fill="#ff7611"/>
+  <path d="M183 135c42 12 82 11 120-3-17 33-17 66 0 100-41-5-78 3-111 24 6-40 3-81-9-121Z" fill="#d62305"/>
+  <path d="M222 156c26 11 40 28 42 51-29-3-49-17-59-42Zm1 80c21-11 36-27 45-48 12 19 14 41 5 66-19-2-36-8-50-18Z" fill="#7b1607" opacity=".9"/>
+  <g fill="none" stroke="#facc15" stroke-width="5" stroke-linecap="round">
+    <path d="M178 126c47 12 91 10 132-5"/>
+    <path d="M190 284c50-26 102-39 156-34"/>
+    <path d="M203 166c21 3 34 14 40 32"/>
+    <path d="M246 258c22-14 35-32 39-54"/>
+  </g>
+  <g fill="#ffb000">
+    <circle cx="176" cy="178" r="7"/>
+    <circle cx="319" cy="172" r="7"/>
+    <circle cx="196" cy="250" r="7"/>
+    <circle cx="338" cy="238" r="7"/>
+  </g>
+  <path d="M356 262c36-1 64 4 84 16-5 18-23 29-55 34l-28-16Z" fill="#d72408"/>
+  <path d="M373 271c22 0 40 4 53 12-5 9-18 14-39 17Z" fill="#ff7611"/>
+</svg>

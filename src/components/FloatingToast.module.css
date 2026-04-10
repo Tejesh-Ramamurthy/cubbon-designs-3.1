@@ -1,0 +1,66 @@
+.wrapper {
+  width: 100%;
+}
+
+.toast {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  left: 16px;
+  z-index: 3;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px;
+  border: 1px solid #000000;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #000000;
+}
+
+.stack {
+  flex-direction: column;
+}
+
+.row {
+  flex-direction: row;
+}
+
+.copy {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.title,
+.text {
+  color: inherit;
+  font-size: clamp(11px, 3vw, 14px);
+  line-height: 1.18;
+  letter-spacing: 0;
+}
+
+.title {
+  margin-bottom: 3px;
+  font-weight: 700;
+}
+
+.text {
+  font-weight: 400;
+}
+
+.actions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.stack .actions {
+  width: 100%;
+}
+
+.stack .actions > * {
+  width: 100%;
+}

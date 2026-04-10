@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 450" role="img" aria-labelledby="title" shape-rendering="crispEdges">
+  <title id="title">Dog walking away in grass</title>
+  <rect width="450" height="450" fill="#4f8f38"/>
+  <path d="M0 78h450v372H0Z" fill="#2f7f35"/>
+  <path d="M0 250h450v200H0Z" fill="#176b2e"/>
+  <g opacity=".6">
+    <rect x="20" y="88" width="98" height="24" fill="#64a24b"/>
+    <rect x="160" y="50" width="150" height="28" fill="#4c8f3f"/>
+    <rect x="318" y="110" width="112" height="26" fill="#27713c"/>
+    <rect x="28" y="330" width="180" height="24" fill="#135b2b"/>
+    <rect x="286" y="296" width="136" height="22" fill="#236d2e"/>
+  </g>
+  <path d="M200 94c-33 10-54 41-58 92-4 50 5 118 26 201h45c3-43 5-83 7-121h14c5 40 14 79 26 119h44c0-62-5-119-16-171-10-48-23-82-41-103-13-15-29-21-47-17Z" fill="#9b7047"/>
+  <path d="M176 139c20 18 46 27 78 26 16 26 27 62 33 107-37-18-77-20-119-6-12-56-9-98 8-127Z" fill="#b88958"/>
+  <path d="M170 100c18-16 40-23 67-20 23 2 41 13 53 32-25 11-53 16-84 13-15-1-27-9-36-25Z" fill="#a7794d"/>
+  <path d="M154 97c-17 1-32 14-43 38 20 9 40 8 60-3Zm116 1c21 1 38 16 51 44-20 7-41 2-63-16Z" fill="#4c321f"/>
+  <path d="M178 121c35 19 72 20 111 3l4 17c-39 18-78 17-119-3Z" fill="#cbd5e1"/>
+  <path d="M170 385c-16 22-26 42-29 61h61c6-18 10-38 11-61Zm96 0c14 23 23 43 27 61h60c-7-21-18-42-34-61Z" fill="#6c472f"/>
+  <path d="M146 185c-24 53-38 104-41 153" stroke="#835839" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <path d="M292 188c23 49 35 99 36 150" stroke="#835839" stroke-width="22" stroke-linecap="round" fill="none"/>
+</svg>

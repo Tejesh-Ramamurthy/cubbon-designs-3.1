@@ -1,0 +1,9 @@
+.sectionB {
+  position: relative;
+  flex: 0 0 auto;
+  width: 100%;
+  margin-top: auto;
+  aspect-ratio: 1 / 1;
+  background: #0b7d10;
+  overflow: hidden;
+}

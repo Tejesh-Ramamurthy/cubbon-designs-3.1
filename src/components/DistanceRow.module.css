@@ -1,0 +1,35 @@
+.distanceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  max-width: 100%;
+  color: #000000;
+}
+
+.copy {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+
+.label {
+  font-size: clamp(10px, 2.4vw, 12px);
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.distance {
+  min-width: 0;
+  color: #000000;
+  font-size: clamp(13px, 3.5vw, 16px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.action {
+  min-height: 30px;
+  padding-inline: 14px;
+}

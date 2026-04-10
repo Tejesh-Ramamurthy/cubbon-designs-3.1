@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 450" role="img" aria-labelledby="title" shape-rendering="crispEdges">
+  <title id="title">Cloud ring in grass</title>
+  <rect width="450" height="450" fill="#168d11"/>
+  <path d="M0 52h450v398H0Z" fill="#0b7e10"/>
+  <path d="M0 248h450v202H0Z" fill="#08630e"/>
+  <g opacity=".7">
+    <rect x="18" y="42" width="98" height="22" fill="#209d18"/>
+    <rect x="296" y="66" width="132" height="22" fill="#1e9417"/>
+    <rect x="52" y="318" width="132" height="26" fill="#076d0d"/>
+    <rect x="255" y="328" width="142" height="22" fill="#07670d"/>
+  </g>
+  <g fill="#eef7f7">
+    <ellipse cx="138" cy="112" rx="48" ry="34"/>
+    <ellipse cx="180" cy="86" rx="22" ry="20"/>
+    <ellipse cx="242" cy="74" rx="64" ry="34"/>
+    <ellipse cx="302" cy="95" rx="42" ry="30"/>
+    <ellipse cx="342" cy="168" rx="28" ry="24"/>
+    <ellipse cx="367" cy="202" rx="36" ry="30"/>
+    <ellipse cx="330" cy="298" rx="50" ry="36"/>
+    <ellipse cx="255" cy="328" rx="62" ry="42"/>
+    <ellipse cx="158" cy="342" rx="48" ry="31"/>
+    <ellipse cx="90" cy="276" rx="58" ry="42"/>
+    <ellipse cx="74" cy="208" rx="44" ry="28"/>
+    <ellipse cx="72" cy="150" rx="24" ry="23"/>
+  </g>
+  <g fill="#f8ffff">
+    <circle cx="20" cy="46" r="22"/>
+    <circle cx="382" cy="118" r="13"/>
+    <circle cx="116" cy="66" r="13"/>
+    <circle cx="211" cy="260" r="14"/>
+    <circle cx="128" cy="232" r="12"/>
+    <circle cx="226" cy="33" r="8"/>
+  </g>
+  <g fill="#cbd5e1" opacity=".9">
+    <rect x="288" y="89" width="27" height="5"/>
+    <rect x="308" y="82" width="5" height="18"/>
+    <rect x="84" y="289" width="23" height="5"/>
+    <rect x="94" y="283" width="5" height="17"/>
+    <rect x="286" y="352" width="25" height="5"/>
+    <rect x="297" y="345" width="5" height="19"/>
+  </g>
+</svg>
